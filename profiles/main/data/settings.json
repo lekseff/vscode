@@ -1,0 +1,172 @@
+{
+  "editor.fontSize": 17,
+  "terminal.integrated.fontSize": 17,
+  "files.autoSave": "onFocusChange",
+  "workbench.startupEditor": "none",
+  "indentRainbow.indicatorStyle": "light",
+  "editor.guides.bracketPairs": true,
+  "editor.bracketPairColorization.enabled": true,
+  "editor.fontWeight": "400",
+  "editor.lineHeight": 1.5,
+  "editor.letterSpacing": -0.1,
+  "editor.fontVariations": false,
+  "editor.fontLigatures": true,
+  "[vue]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "explorer.confirmPasteNative": false,
+  "explorer.confirmDelete": false,
+  "git.openRepositoryInParentFolders": "never",
+  "editor.minimap.enabled": false,
+  "redhat.telemetry.enabled": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "workbench.iconTheme": "catppuccin-latte",
+  "workbench.tree.indent": 18,
+  "editor.scrollbar.horizontalScrollbarSize": 8,
+  "editor.scrollbar.verticalScrollbarSize": 12,
+  "editor.mouseWheelScrollSensitivity": 3,
+  "editor.smoothScrolling": true,
+  "editor.linkedEditing": true,
+  "editor.glyphMargin": false,
+  "breadcrumbs.symbolPath": "off",
+  "breadcrumbs.icons": false,
+  "editor.gotoLocation.multipleDefinitions": "goto",
+  "scm.inputFontSize": 14,
+  "editor.tabSize": 2,
+  "editor.gotoLocation.multipleReferences": "goto",
+  "terminal.integrated.lineHeight": 1.1,
+  "terminal.integrated.defaultProfile.windows": "PowerShell",
+  "security.workspace.trust.enabled": false,
+  "copyright.copyrightLine": "Develop By Hismith",
+  "copyrighter.newFilesOnly": true,
+  "copyrighter.note": "My copiright",
+  "copyrighter.license": "none",
+  "copyrighter.author": "none",
+  "copyrightInserter.license": "user",
+  "copyrightInserter.holder": "",
+  "copyrightInserter.useLineComment": true,
+  "copyrightInserter.userText": "My text",
+  "autoCopyrighter.license": "none",
+  "autoCopyrighter.note": "Develop by Hismith",
+  "autoCopyrighter.author": "false",
+  "powerHeader.autoInsert.allow": "always",
+  "powerHeader.autoInsert.enable": true,
+  "powerHeader.autoInsert.languages": [],
+  "powerHeader.update.content": [" Developed by HiSmith.ru"],
+  "powerHeader.variables": [],
+  "powerHeader.template": " Developed by HiSmith.ru ",
+  "cSpell.language": "en, ru",
+  "cSpell.userWords": [
+    "Aleksey",
+    "alrud",
+    "apikey",
+    "atol",
+    "Axios",
+    "heroicons",
+    "hismith",
+    "Kontakte",
+    "Metrika",
+    "microdengi",
+    "Nuxt",
+    "nuxtjs",
+    "pinia",
+    "tanstack",
+    "vcard",
+    "VITE",
+    "vrezka",
+    "vuetify",
+    "Zayachnikov",
+    "Алруд",
+    "десктопном",
+    "Инвалидация",
+    "Микроденьги",
+    "Модалка",
+    "модалке",
+    "модалки",
+    "модалку",
+    "промокоду",
+    "роут",
+    "роута",
+    "роутов",
+    "чанки"
+  ],
+  "prettier.printWidth": 100,
+  "yaml.format.printWidth": 100,
+  "editor.wordWrap": "on",
+  "editor.wordWrapColumn": 90,
+  "workbench.tree.expandMode": "doubleClick",
+  "chat.commandCenter.enabled": false,
+  "workbench.list.smoothScrolling": true,
+  "workbench.settings.applyToAllProfiles": [
+    "workbench.view.alwaysShowHeaderActions",
+    "editor.fontFamily"
+  ],
+  "workbench.view.showQuietly": {
+    "workbench.panel.output": false
+  },
+  "editor.stickyScroll.enabled": false,
+  "workbench.tree.enableStickyScroll": false,
+  "workbench.view.alwaysShowHeaderActions": true,
+  "workbench.navigationControl.enabled": false,
+  "explorer.autoReveal": false,
+  "explorer.compactFolders": false,
+  "catppuccin-icons.hidesExplorerArrows": true,
+  "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "window.confirmBeforeClose": "always",
+  "todo-tree.general.statusBar": "tags",
+  "todo-tree.highlights.customHighlight": {
+    "BUG": {
+      "icon": "bug"
+    },
+    "HACK": {
+      "icon": "tools"
+    },
+    "FIXME": {
+      "icon": "flame"
+    },
+    "XXX": {
+      "icon": "x"
+    },
+    "[ ]": {
+      "icon": "issue-draft"
+    },
+    "[x]": {
+      "icon": "issue-closed"
+    }
+  },
+  "todo-tree.highlights.defaultHighlight": {},
+  "todo-tree.highlights.useColourScheme": true,
+  "projectManager.tags": ["Personal", "hismith", "microdengi"],
+  "i18n-ally.dirStructure": "dir",
+  "svg.preview.mode": "svg",
+  "workbench.editor.defaultBinaryEditor": "default",
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.enablePreviewFromCodeNavigation": true,
+  "workbench.editorAssociations": {
+    "*.svg": "default"
+  },
+  "workbench.editor.wrapTabs": true,
+  "eslint.useFlatConfig": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "color-highlight.markerType": "dot-before",
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "cursor.composer.textSizeScale": 1.15,
+  "editor.fontFamily": "'Cascadia Code', 'Fira Code', Consolas, 'Courier New'",
+  "git.confirmSync": false,
+  "workbench.colorTheme": "Moegi Dark",
+  "workbench.preferredDarkColorTheme": "Moegi Dark",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
+}
